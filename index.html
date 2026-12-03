@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Profile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="top-bar">
+      <span class="status"><span class="dot"></span> Available</span>
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">☀️</button>
+    </div>
+
+    <div class="avatar" aria-hidden="true">TP</div>
+    <h1>Test Profile</h1>
+    <p class="subtitle">Minimalist Builder &bull; Web &amp; Code</p>
+    <p class="bio">Crafting fast, lightweight experiences on the web without the bloat.</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="stack">Stack</button>
+      <button class="tab" data-tab="projects">Projects</button>
+      <button class="tab" data-tab="links">Links</button>
+    </div>
+
+    <section id="tab-stack" class="panel active">
+      <div class="chips">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GitHub Pages</span>
+      </div>
+    </section>
+
+    <section id="tab-projects" class="panel">
+      <ul class="list">
+        <li><strong>test-profile</strong> — Zero-bloat personal card</li>
+        <li><strong>micro-utils</strong> — Tiny vanilla JS helpers</li>
+      </ul>
+    </section>
+
+    <section id="tab-links" class="panel">
+      <div class="actions">
+        <button id="copy-btn" class="primary-btn">Copy Profile URL</button>
+      </div>
+    </section>
+
+    <p id="toast" class="toast" aria-live="polite"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
